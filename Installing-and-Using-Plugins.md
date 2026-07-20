@@ -49,51 +49,43 @@ To check that `itixo-claude` is active, type `/` in your chat to see a list of a
 
 ## Claude Desktop
 
-Claude Desktop shares the same plugin system as Claude Code, so the same slash commands work when typed in the chat.
+Claude Desktop is a GUI app — `/plugin` slash commands do **not** work here (they are CLI-only). Plugins are managed through the plugin browser UI instead. Note: plugins are available in the **Code** tab and **Cowork**, not in the plain Chat tab.
 
 ### Add the Marketplace
 
-In Claude Desktop, type into the chat:
+Claude Desktop currently has no GUI for adding a custom marketplace. Register it once using the Claude Code CLI in a terminal:
 
 ```
 /plugin marketplace add ITIXO-Playground/itixo-marketplace
 ```
 
-Press Enter to execute the command. Claude Desktop will register the marketplace.
+After that, the marketplace and its plugins are available to browse from Claude Desktop's plugin UI.
 
 ### Install the itixo-claude Plugin
 
-In the chat, run:
-
-```
-/plugin install itixo-claude@itixo-marketplace
-```
-
-Claude Desktop will download and activate the plugin.
+1. In the Code tab, click the **+** button next to the prompt box.
+2. Select **Plugins**.
+3. Choose **Add plugin** to open the plugin browser.
+4. Find **itixo-claude** (from the `itixo-marketplace` marketplace) and click **Install**.
+5. Pick the installation scope: **User** (all your projects), **Project** (shared with collaborators), or **Local** (this repo only).
 
 ### Verify Installation
 
-Type `/` in the chat to see available agents and skills from the plugin. You can also check your Claude Desktop plugin settings screen to confirm `itixo-claude` is listed. *(The exact verification command is not confirmed in this repo — consult Claude Desktop's settings or documentation for the full plugin status check.)*
+Click **+** → **Plugins** → **Manage plugins** and confirm `itixo-claude` is listed and enabled. The plugin's agents and skills will also appear in the `/` menu in the prompt box.
 
-### Configure Auto-Updates (Recommended)
+### Enable Auto-Updates (Recommended)
 
-To ensure you receive plugin updates automatically, we recommend checking that auto-updates are enabled:
+Third-party marketplaces have auto-update **disabled by default** in Claude Desktop (only official Anthropic marketplaces auto-update out of the box). After adding the marketplace, enable it so `itixo-claude` picks up new versions automatically:
 
-1. Open Claude Desktop settings (typically in the top menu or sidebar).
-2. Look for **Extensions**, **Plugins**, or **Marketplace** settings.
-3. Confirm that automatic updates for plugins and marketplaces are enabled.
-
-This is a good practice to stay current with new features and improvements. *(Exact location of these settings may vary depending on your Claude Desktop version — verify in your Claude Desktop settings if you have difficulty locating them.)*
+1. Click **+** → **Plugins** → **Manage plugins**.
+2. Find the `itixo-marketplace` marketplace entry.
+3. Toggle **Enable auto-update**.
 
 ### Update or Remove the Plugin
 
-**To update:** If auto-updates are disabled, you can manually run:
+**To update:** With auto-update enabled, updates apply automatically. Otherwise run `/plugin marketplace update itixo-marketplace` from the Claude Code CLI.
 
-```
-/plugin install itixo-claude@itixo-marketplace
-```
-
-**To remove:** Use your Claude Desktop plugin or marketplace settings UI to uninstall `itixo-claude`. For the exact uninstall command syntax, check your Claude Desktop documentation. *(The exact uninstall command is not confirmed in this repo.)*
+**To remove:** Click **+** → **Plugins** → **Manage plugins**, select `itixo-claude`, and click **Uninstall**. If the plugin is enabled in a project's `.claude/settings.json`, you'll be asked whether to disable it locally or uninstall for everyone.
 
 ---
 
