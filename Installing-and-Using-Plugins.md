@@ -4,7 +4,7 @@ This guide covers installation and usage for all supported platforms. Jump to yo
 
 - [Claude Code (CLI)](#claude-code-cli)
 - [Claude Desktop](#claude-desktop)
-- [Codex](#codex)
+- [Codex app (GUI)](#codex-app-gui)
 - [Codex CLI](#codex-cli)
 
 ---
@@ -80,43 +80,42 @@ Third-party marketplaces have auto-update **disabled by default** (only official
 
 ---
 
-## Codex
+## Codex app (GUI)
+
+Codex is the code-focused experience in the ChatGPT desktop app. Plugin setup is handled in the visual **Plugins** directory; terminal commands belong only in the [Codex CLI section](#codex-cli).
 
 ### Add the Marketplace
 
-In Codex, use the command:
+1. Open the ChatGPT desktop app and select **Codex**.
+2. Open **Plugins**.
+3. From the Plugins page action menu, choose **Add marketplace**.
+4. In **Source**, enter `ITIXO-Playground/itixo-marketplace`.
+5. Leave **Git ref** and **Sparse paths** empty to use the repository defaults, then select **Add marketplace**.
 
-```
-codex plugin marketplace add ITIXO-Playground/itixo-marketplace
-```
-
-Run this from your Codex terminal or chat. Codex will register the marketplace (reading from `.agents/plugins/marketplace.json` in the repository, or falling back to the legacy `.claude-plugin/marketplace.json` if present).
+The new source appears as **Itixo Marketplace** in the Plugins directory.
 
 ### Install the itixo-codex Plugin
 
-Once the marketplace is registered, install the plugin via the Codex browser UI:
-
-1. Open the `/plugins` browser view in your Codex interface.
-2. Search for or browse to **itixo-codex**.
-3. Click **Install**.
-
-Codex will activate the plugin and load its agents, prompts, and orchestration rules.
+1. In **Plugins**, select **Itixo Marketplace** as the source, or search for **itixo-codex**.
+2. Open the **itixo-codex** plugin details.
+3. Select the plus button or **Install plugin**.
+4. Start a new Codex chat so the plugin's skills, prompts, tools, and rules are loaded.
 
 ### Verify Installation
 
-In the `/plugins` browser view, you should see `itixo-codex` listed with a status of **Installed** and its version (e.g., 0.1.4).
-
-Test a feature from the plugin (e.g., invoke one of its agents) to confirm it's working.
+Open **Plugins** and check the **Installed** row. **itixo-codex** should be present and enabled. Open its details to review the installed version and bundled capabilities.
 
 ### Update or Remove the Plugin
 
-*(Exact update/uninstall UI is not confirmed in this repo — only the install-via-`/plugins`-browser flow is documented.)* Check the `/plugins` browser for update or uninstall controls next to `itixo-codex`; if none appear, consult Codex documentation.
+To refresh Git marketplaces, open **Plugins → Manage** and use the marketplace **Upgrade** action. Open **itixo-codex** afterward and apply an available update if prompted.
+
+To keep the plugin installed but inactive, open its details and choose **Disable plugin**. To remove it, choose **Uninstall plugin**. Workspace-managed plugins may be controlled by an administrator and may not offer these actions.
 
 ---
 
 ## Codex CLI
 
-Codex CLI is the terminal entry point to Codex and supports the same plugin marketplace commands.
+Codex CLI is the terminal-first Codex experience. It can manage Git or local marketplaces and install, list, enable, disable, or remove their plugins. The commands below use the marketplace and plugin names declared by this repository.
 
 ### Add the Marketplace
 
@@ -126,72 +125,56 @@ In your terminal, run:
 codex plugin marketplace add ITIXO-Playground/itixo-marketplace
 ```
 
-This registers the marketplace for use with Codex CLI.
+This adds the Git marketplace under its declared name, `itixo-marketplace`.
 
 ### Install the itixo-codex Plugin
 
-*(The exact syntax for installing plugins via Codex CLI is not confirmed in this repo. The only verified Codex command is `codex plugin marketplace add`.)*
+Install the plugin from the registered marketplace:
 
-To install the plugin via Codex CLI, check the available subcommands:
-
-```
-codex plugin --help
+```bash
+codex plugin add itixo-codex@itixo-marketplace
 ```
 
-or
-
-```
-codex --help
-```
-
-Look for `install` or similar subcommands and follow the guidance there. Alternatively, you can install the plugin via the Codex app's `/plugins` browser UI as described in the [Codex section](#codex) above.
+Start a new Codex CLI session after installation so the plugin's bundled capabilities are loaded. You can also launch the interactive CLI, open its plugin browser, select the **itixo-marketplace** tab, and install **itixo-codex** there.
 
 ### Verify Installation
 
-*(The exact syntax for listing plugins via Codex CLI is not confirmed in this repo.)*
+List plugins from the Itixo marketplace:
 
-Check the available subcommands to list installed plugins:
-
-```
-codex plugin --help
+```bash
+codex plugin list --marketplace itixo-marketplace
 ```
 
-or
-
-```
-codex --help
-```
-
-Look for `list` or `status` subcommands and follow the guidance there to verify `itixo-codex` is installed.
+Confirm that `itixo-codex@itixo-marketplace` reports `installed, enabled` and the expected version.
 
 ### Update or Remove the Plugin
 
-*(The exact syntax for updating and uninstalling plugins via Codex CLI is not confirmed in this repo.)*
+Refresh the Git marketplace to pick up its latest plugin versions:
 
-For update and remove operations, consult the available subcommands:
-
-```
-codex plugin --help
+```bash
+codex plugin marketplace upgrade itixo-marketplace
 ```
 
-or
+Remove the plugin without removing the marketplace:
 
+```bash
+codex plugin remove itixo-codex@itixo-marketplace
 ```
-codex --help
+
+Remove the marketplace source when it is no longer needed:
+
+```bash
+codex plugin marketplace remove itixo-marketplace
 ```
 
-Look for `update`, `upgrade`, `uninstall`, or similar subcommands. Alternatively, you can manage plugin updates and removal via the Codex app's `/plugins` browser UI as described in the [Codex section](#codex) above.
-
-### Config and Plugin State
-
-*(The exact location of Codex CLI configuration files (e.g., ~/.codex/config.toml) and whether Codex CLI and the Codex app share plugin state are not documented in the itixo-marketplace repository — verify these details against your Codex CLI documentation to ensure you're editing the correct config file.)*
+The interactive CLI plugin browser can also install or uninstall plugins and toggle an installed plugin on or off.
 
 ---
 
 ## Troubleshooting
 
-- **Plugin not appearing after install?** Try restarting Claude Code, Claude Desktop, or Codex.
-- **Marketplace not found?** Double-check the repository URL: `ITIXO-Playground/itixo-marketplace`.
-- **Version mismatch?** Ensure you're using a compatible Claude or Codex version (check your platform's settings or `--version` flag).
+- **Plugin not appearing after install?** Refresh the Plugins directory, then start a new chat or CLI session. Restart the app or CLI if it still does not appear.
+- **Marketplace not found?** Double-check the source: `ITIXO-Playground/itixo-marketplace`. Private-repository access and workspace policy can also restrict marketplace or plugin availability.
+- **Version mismatch?** Upgrade the Git marketplace, then verify the installed plugin version. Update the ChatGPT desktop app or Codex CLI if marketplace controls are missing.
 
 For detailed information about the plugins themselves, see the repository README at https://github.com/ITIXO-Playground/itixo-marketplace.
