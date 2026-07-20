@@ -88,9 +88,10 @@ Codex is the code-focused experience in the ChatGPT desktop app. Plugin setup is
 
 1. Open the ChatGPT desktop app and select **Codex**.
 2. Open **Plugins**.
-3. From the Plugins page action menu, choose **Add marketplace**.
-4. In **Source**, enter `ITIXO-Playground/itixo-marketplace`.
-5. Leave **Git ref** and **Sparse paths** empty to use the repository defaults, then select **Add marketplace**.
+3. In the top-right corner of the Plugins page, find the split **Create** button. Click the small down arrow on the right side of the button—not the main **Create** action, which opens **Create plugin**.
+4. In the dropdown menu, choose **Add marketplace**.
+5. In **Source**, enter `ITIXO-Playground/itixo-marketplace`.
+6. Leave **Git ref** and **Sparse paths** empty to use the repository defaults, then select **Add marketplace**.
 
 The new source appears as **Itixo Marketplace** in the Plugins directory.
 
