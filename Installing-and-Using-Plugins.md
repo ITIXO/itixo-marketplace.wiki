@@ -53,32 +53,30 @@ Plugins are available in the **Code** tab and **Cowork**, not in the plain Chat 
 
 ### Add the Marketplace
 
-1. Click **Customize** in the left sidebar.
-2. Open the **Plugins** tab.
-3. In the **Personal plugins** section, click the **+** button and select **Add marketplace**.
-4. Enter the marketplace repository: `ITIXO-Playground/itixo-marketplace`.
+1. Open **Settings** and go to the **Customize** section in the left sidebar, then select **Plugins**.
+2. Click the **Add** dropdown in the top-right corner and choose **Add marketplace**.
+3. Enter the marketplace repository: `ITIXO-Playground/itixo-marketplace`.
 
-The marketplace is registered and its plugins become available to browse.
+The marketplace appears as a chip at the top of the Plugins page, and its plugins become available to browse.
 
 ### Install the itixo-claude Plugin
 
-1. In **Customize → Plugins**, click **Browse plugins**.
-2. Find **itixo-claude** (from the `itixo-marketplace` marketplace) and click **Install**.
-3. Pick the installation scope: **User** (all your projects), **Project** (shared with collaborators), or **Local** (this repo only).
+1. On the same **Plugins** page, click **Browse**.
+2. Find **Itixo claude** (from the `itixo-marketplace` marketplace) and install it.
 
 ### Verify Installation
 
-In **Customize → Plugins**, open **Manage plugins** and confirm `itixo-claude` is listed and enabled. The plugin's agents and skills will also appear in the `/` menu in the prompt box.
+The installed plugin appears in the plugin list on the **Plugins** page (author: Itixo). Its agents and skills will also appear in the `/` menu in the prompt box.
 
 ### Enable Auto-Updates (Recommended)
 
-Third-party marketplaces have auto-update **disabled by default** (only official Anthropic marketplaces auto-update out of the box). After adding the marketplace, check the auto-update setting so `itixo-claude` picks up new versions automatically: in the plugins area, open the `itixo-marketplace` marketplace entry and enable auto-update / automatic sync if the toggle is available there.
+Third-party marketplaces have auto-update **disabled by default** (only official Anthropic marketplaces auto-update out of the box). After adding the marketplace, check the auto-update setting so `itixo-claude` picks up new versions automatically: open the `ITIXO-Playground/itixo-marketplace` marketplace chip at the top of the **Plugins** page and enable auto-update / automatic sync if the toggle is available there.
 
 ### Update or Remove the Plugin
 
 **To update:** With auto-update enabled, updates apply automatically.
 
-**To remove:** In **Customize → Plugins → Manage plugins**, select `itixo-claude` and choose **Uninstall** (or **Disable** to keep it installed but turned off). If the plugin is enabled in a project's shared settings, you'll be asked whether to disable it locally or uninstall for everyone.
+**To remove:** On the **Plugins** page, open the plugin's entry in the list and choose **Uninstall** (or **Disable** to keep it installed but turned off). If the plugin is enabled in a project's shared settings, you'll be asked whether to disable it locally or uninstall for everyone.
 
 ---
 
