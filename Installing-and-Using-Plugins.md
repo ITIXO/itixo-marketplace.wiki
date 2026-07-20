@@ -102,6 +102,17 @@ The new source appears as **Itixo Marketplace** in the Plugins directory.
 3. Select the plus button or **Install plugin**.
 4. Start a new Codex chat so the plugin's skills, prompts, tools, and rules are loaded.
 
+### Install the Itixo Custom Agents
+
+`itixo-codex` includes templates for the shared `itixo-*` custom agents, but Codex does not discover templates while they remain inside a plugin. After installing the plugin, invoke the `itixo-codex:install-agents` skill in a new Codex task.
+
+The skill will ask you to choose both of the following:
+
+1. **Scope:** choose **personal** to install into `~/.codex/agents/`, or **project** to install into `<project-root>/.codex/agents/`. Project installation requires the explicit project root.
+2. **Cheap-role model:** use the default **Luna + low** for `itixo-investigator` and `itixo-docs-updater`, or choose the **Terra + low** fallback if Luna workers are unavailable. The implementation roles use Terra + medium.
+
+The installer safely creates or updates only TOML files carrying its exact Itixo-managed marker. It refuses unmanaged conflicts and leaves unchanged managed files alone. After a successful install, start another new task or restart Codex so it discovers the custom agents.
+
 ### Verify Installation
 
 Open **Plugins** and check the **Installed** row. **itixo-codex** should be present and enabled. Open its details to review the installed version and bundled capabilities.
@@ -137,6 +148,12 @@ codex plugin add itixo-codex@itixo-marketplace
 ```
 
 Start a new Codex CLI session after installation so the plugin's bundled capabilities are loaded. You can also launch the interactive CLI, open its plugin browser, select the **itixo-marketplace** tab, and install **itixo-codex** there.
+
+### Install the Itixo Custom Agents
+
+In the new CLI session, invoke `itixo-codex:install-agents` before using `dirigent`. Choose **personal** scope for `~/.codex/agents/`, or **project** scope for `<project-root>/.codex/agents/` and provide the project root explicitly. Choose the default Luna + low cheap-role templates, or the Terra + low fallback when Luna workers are unavailable; implementation roles remain Terra + medium.
+
+The installer updates only exact Itixo-managed TOML files, refuses unmanaged conflicts, and skips unchanged managed files. Start another Codex CLI session after installation so Codex discovers the agents.
 
 ### Verify Installation
 
