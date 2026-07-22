@@ -1,5 +1,9 @@
 ## Changelog
 
+### 0.2.4 — Dirigent statistics (2026-07-22)
+
+Both `itixo-claude` and `itixo-codex` now provide the explicitly invoked `dirigent-stats` skill (`/dirigent-stats` and `$dirigent-stats`). It reports exact current-task recorded token consumption for the orchestrator and all recursive subagents, aggregated by agent type and runtime model with run counts and one-decimal shares. Active and missing data are labeled; estimates and savings are not reported. The Codex runtime-model hook is preserved.
+
 ### 0.2.3 — Parallel worker orchestration (2026-07-22)
 
 Both providers now support four direct workers plus the orchestrator for safe parallel work. Claude uses ordinary subagents, not experimental Agent Teams; Codex requires `agents.max_threads >= 5` and recommends `max_depth = 1`. The skill saturates available independent work, refills freed slots, and reports concurrency-cap or dependency shortfalls.
