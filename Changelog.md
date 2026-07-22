@@ -1,5 +1,9 @@
 ## Changelog
 
+### 0.2.8 — Namespaced Dirigent statistics (2026-07-22)
+
+Namespaced marketplace invocations now return current-session reports for Claude `/itixo-claude:dirigent-stats` and Codex `$itixo-codex:dirigent-stats`. Existing unqualified forms remain supported.
+
 ### 0.2.7 — Dirigent statistics cache and self-healing (2026-07-22)
 
 Both `itixo-claude` and `itixo-codex` initialize Dirigent statistics at `SessionStart`. After completed turns, `Stop` refreshes an atomic per-session cached report, so explicit stats requests normally return nearly instantly; a bounded fallback self-heals missing or invalid cache data. Recoverable and no-data cases no longer report the former context error, while same-session isolation remains preserved.
