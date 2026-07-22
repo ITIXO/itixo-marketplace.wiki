@@ -1,5 +1,9 @@
 ## Changelog
 
+### 0.2.7 — Dirigent statistics cache and self-healing (2026-07-22)
+
+Both `itixo-claude` and `itixo-codex` initialize Dirigent statistics at `SessionStart`. After completed turns, `Stop` refreshes an atomic per-session cached report, so explicit stats requests normally return nearly instantly; a bounded fallback self-heals missing or invalid cache data. Recoverable and no-data cases no longer report the former context error, while same-session isolation remains preserved.
+
 ### 0.2.6 — Plugin validation workflow (2026-07-22)
 
 GitHub Actions now validates plugins on pull requests and manual workflow dispatch, enforcing changed-plugin version bumps and a corresponding published Wiki version heading. Both marketplace entries are categorized as Developer Tools.
