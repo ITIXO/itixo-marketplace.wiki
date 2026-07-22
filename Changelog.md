@@ -1,5 +1,9 @@
 ## Changelog
 
+### 0.2.5 — Dirigent session-scoped statistics and orchestration (2026-07-22)
+
+Both `itixo-claude` and `itixo-codex` now register Dirigent statistics with the current session identity at `SessionStart` and report only the current root session plus its recursive subagents; cross-session selection is not supported. The skill description makes this per-session scope explicit. Orchestration now uses one root orchestrator with up to (and exactly, when fully provisioned) three direct workers. Codex recommends `agents.max_threads >= 4` and `max_depth = 1`; runtime-cap reductions are not reported.
+
 ### 0.2.4 — Dirigent statistics (2026-07-22)
 
 Both `itixo-claude` and `itixo-codex` now provide the explicitly invoked `dirigent-stats` skill (`/dirigent-stats` and `$dirigent-stats`). It reports exact current-task recorded token consumption for the orchestrator and all recursive subagents, aggregated by agent type and runtime model with run counts and one-decimal shares. Active and missing data are labeled; estimates and savings are not reported. The Codex runtime-model hook is preserved.
