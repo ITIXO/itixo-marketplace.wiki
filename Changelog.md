@@ -1,5 +1,9 @@
 ## Changelog
 
+### 0.2.6 — Plugin validation workflow (2026-07-22)
+
+GitHub Actions now validates plugins on pull requests and manual workflow dispatch, enforcing changed-plugin version bumps and a corresponding published Wiki version heading. Both marketplace entries are categorized as Developer Tools.
+
 ### 0.2.5 — Dirigent session-scoped statistics and orchestration (2026-07-22)
 
 Both `itixo-claude` and `itixo-codex` now register Dirigent statistics with the current session identity at `SessionStart` and report only the current root session plus its recursive subagents; cross-session selection is not supported. The skill description makes this per-session scope explicit. Orchestration now uses one root orchestrator with up to (and exactly, when fully provisioned) three direct workers. Codex recommends `agents.max_threads >= 4` and `max_depth = 1`; runtime-cap reductions are not reported.
