@@ -1,5 +1,9 @@
 ## Changelog
 
+### 0.2.10 — Configurable cheap-agent model and effort (2026-07-23)
+
+The Codex agent installer now asks separately for the cheap-role model and effort, recommending Luna + high and supporting Terra + low as a fallback. Scope selection remains explicit, and each choice can be overridden with `--cheap-model` and `--cheap-effort`.
+
 ### 0.2.9 — Richer plugin listings and Codex icon (2026-07-23)
 
 Claude and Codex marketplace listings now provide richer plugin details, and Codex has a dedicated marketplace icon.
