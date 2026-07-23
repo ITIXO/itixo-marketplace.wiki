@@ -1,5 +1,9 @@
 ## Changelog
 
+### itixo-codex 0.2.11 and itixo-claude 0.2.10 — Per-agent model and effort overrides (2026-07-23)
+
+Codex users can now install model and effort overrides independently for any of the seven `itixo-*` agents while preserving existing tier defaults when no override is supplied. Claude users can explicitly override the model and effort for a matching agent invocation while omitted values keep generated defaults. Both providers allow an explicitly selected planner model to exceed the caller where provider and organization policy permits.
+
 ### 0.2.10 — Configurable cheap-agent model and effort (2026-07-23)
 
 The Codex agent installer now asks separately for the cheap-role model and effort, recommending Luna + high and supporting Terra + low as a fallback. Scope selection remains explicit, and each choice can be overridden with `--cheap-model` and `--cheap-effort`.

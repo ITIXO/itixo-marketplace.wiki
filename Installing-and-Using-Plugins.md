@@ -106,12 +106,13 @@ The new source appears as **Itixo Marketplace** in the Plugins directory.
 
 `itixo-codex` includes templates for the shared `itixo-*` custom agents, but Codex does not discover templates while they remain inside a plugin. After installing the plugin, invoke the `itixo-codex:install-agents` skill in a new Codex task.
 
-The skill will ask you to choose both of the following:
+The skill will ask you to choose:
 
 1. **Scope:** choose **personal** to install into `~/.codex/agents/`, or **project** to install into `<project-root>/.codex/agents/`. Project installation requires the explicit project root.
-2. **Cheap-role model:** use the default **Luna + low** for `itixo-investigator` and `itixo-docs-updater`, or choose the **Terra + low** fallback if Luna workers are unavailable. The implementation roles use Terra + medium.
+2. **Cheap-role model and effort:** model and effort are separate choices. The recommended default is **Luna + high** for `itixo-investigator` and `itixo-docs-updater`; **Terra + low** is the fallback. Without overrides, implementation roles use Terra + medium and `itixo-planner` inherits.
+3. **Optional per-agent overrides:** any of the seven `itixo-*` agents can receive its own model and/or effort. Repeat `--agent-model id=sol|terra|luna` and `--agent-effort id=none|low|medium|high|xhigh|max` as needed. Each per-agent field wins over the corresponding cheap-role choice; model and effort remain independent. An explicit planner Sol override can exceed the caller model.
 
-The installer safely creates or updates only TOML files carrying its exact Itixo-managed marker. It refuses unmanaged conflicts and leaves unchanged managed files alone. After a successful install, start another new task or restart Codex so it discovers the custom agents.
+The installer safely creates or updates only TOML files carrying its exact Itixo-managed marker. It refuses unmanaged conflicts and leaves unchanged managed files alone. Its summary lists supplied overrides in sorted `agent-models=` and `agent-efforts=` fields and omits each field when absent. After a successful install, start another new task or restart Codex so it discovers the custom agents. Provider or organization restrictions may constrain available overrides.
 
 ### Verify Installation
 
@@ -151,7 +152,7 @@ Start a new Codex CLI session after installation so the plugin's bundled capabil
 
 ### Install the Itixo Custom Agents
 
-In the new CLI session, invoke `itixo-codex:install-agents` before using `dirigent`. Choose **personal** scope for `~/.codex/agents/`, or **project** scope for `<project-root>/.codex/agents/` and provide the project root explicitly. Choose the default Luna + low cheap-role templates, or the Terra + low fallback when Luna workers are unavailable; implementation roles remain Terra + medium.
+In the new CLI session, invoke `itixo-codex:install-agents` before using `dirigent`. Choose **personal** scope for `~/.codex/agents/`, or **project** scope for `<project-root>/.codex/agents/` and provide the project root explicitly. The same tier defaults and optional repeatable per-agent model and effort overrides described above apply to CLI installation.
 
 The installer updates only exact Itixo-managed TOML files, refuses unmanaged conflicts, and skips unchanged managed files. Start another Codex CLI session after installation so Codex discovers the agents.
 
