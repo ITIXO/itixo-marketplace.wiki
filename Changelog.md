@@ -1,5 +1,9 @@
 ## Changelog
 
+### 0.2.9 — Richer plugin listings and Codex icon (2026-07-23)
+
+Claude and Codex marketplace listings now provide richer plugin details, and Codex has a dedicated marketplace icon.
+
 ### 0.2.8 — Namespaced Dirigent statistics (2026-07-22)
 
 Namespaced marketplace invocations now return current-session reports for Claude `/itixo-claude:dirigent-stats` and Codex `$itixo-codex:dirigent-stats`. Existing unqualified forms remain supported.
