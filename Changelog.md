@@ -1,8 +1,12 @@
 ## Changelog
 
-### itixo-claude 0.2.11 and itixo-codex 0.2.13 — Selectable Dirigent statistics views (2026-07-23)
+### 0.2.11
 
-Dirigent statistics can now show agent usage, model usage, or both through `--view agents|models|both`, with both tables remaining the default. Reports use exact `kToks` values, and totals cover the root session plus recursive agents and each agent's input, cache, and output work without double-counting alternate table groupings.
+Claude Dirigent statistics can now show agent usage, model usage, or both through `--view agents|models|both`, with both tables remaining the default. Reports use exact `kToks` values, and totals cover the root session plus recursive agents and each agent's input, cache, and output work without double-counting alternate table groupings.
+
+### 0.2.13
+
+Codex Dirigent statistics can now show agent usage, model usage, or both through `--view agents|models|both`, with both tables remaining the default. Reports use exact `kToks` values, and totals cover the root session plus recursive agents and each agent's input, cache, and output work without double-counting alternate table groupings.
 
 ### itixo-codex 0.2.12 — Clean automatic Dirigent statistics (2026-07-23)
 
