@@ -31,6 +31,14 @@ Once the marketplace is registered, install the plugin:
 
 Claude Code will download and configure the plugin, adding its agents, skills, and orchestration rules to your environment.
 
+### Use an Explicit Agent Model
+
+Request an override in the same prompt that delegates the work. For example:
+
+> Use `itixo-planner` with model `opus` and effort `high` to plan this task.
+
+Claude accepts `opus`, `sonnet`, `haiku`, `fable`, or `inherit` for model and `low`, `medium`, `high`, `xhigh`, or `max` for effort. The override applies only to the matching invocation; omit either value to keep that field's generated default. Explicit Opus may exceed the caller model, but provider or organization restrictions can limit availability. The same natural-language request works with `itixo-claude` in Claude Desktop and Cowork.
+
 ### Verify Installation
 
 To check that `itixo-claude` is active, type `/` in your chat to see a list of available agents and skills from the plugin. You can also check your Claude plugin settings screen to confirm `itixo-claude` is listed. *(The exact verification command is not confirmed in this repo — consult Claude's `/help` or documentation for the full plugin status command.)*
@@ -153,6 +161,26 @@ Start a new Codex CLI session after installation so the plugin's bundled capabil
 ### Install the Itixo Custom Agents
 
 In the new CLI session, invoke `itixo-codex:install-agents` before using `dirigent`. Choose **personal** scope for `~/.codex/agents/`, or **project** scope for `<project-root>/.codex/agents/` and provide the project root explicitly. The same tier defaults and optional repeatable per-agent model and effort overrides described above apply to CLI installation.
+
+For example, this project install gives planner Sol + max and reviewer Luna + xhigh:
+
+```bash
+node "${PLUGIN_ROOT}/scripts/install-agents.js" \
+  --scope project \
+  --project-root "/absolute/project/root" \
+  --agent-model itixo-planner=sol \
+  --agent-effort itixo-planner=max \
+  --agent-model itixo-reviewer=luna \
+  --agent-effort itixo-reviewer=xhigh
+```
+
+The repeatable model flag accepts `sol`, `terra`, or `luna`; the repeatable effort flag accepts `none`, `low`, `medium`, `high`, `xhigh`, or `max`. The override portion of the summary is sorted by agent ID:
+
+```text
+agent-models=itixo-planner:sol,itixo-reviewer:luna agent-efforts=itixo-planner:max,itixo-reviewer:xhigh
+```
+
+Each per-agent field wins over the matching tier setting. Explicit planner Sol may exceed the caller model, but provider or organization restrictions can limit availability.
 
 The installer updates only exact Itixo-managed TOML files, refuses unmanaged conflicts, and skips unchanged managed files. Start another Codex CLI session after installation so Codex discovers the agents.
 
