@@ -1,3 +1,9 @@
+## itixo-copilot
+
+### 0.1.1 — Exact Copilot Dirigent statistics (2026-07-24)
+
+Copilot now documents `/itixo-copilot/dirigent-stats`, which reports exact recorded token usage for the current session and correlated recursive subagents. OpenTelemetry JSONL export must be enabled before starting a session; missing, malformed, unrelated, or ambiguous telemetry is reported as unavailable, with no estimates or transcript/database fallback.
+
 ## itixo-claude
 
 ### 0.4.0 — Remove Dirigent statistics (2026-07-27)
