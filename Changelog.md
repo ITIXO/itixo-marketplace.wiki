@@ -6,6 +6,10 @@ Copilot now documents `/itixo-copilot/dirigent-stats`, which reports exact recor
 
 ## itixo-claude
 
+### 0.3.1 — Automatic safe agent cleanup (2026-07-27)
+
+Claude now automatically and safely removes temporary worktrees and branches created by its agents after work completes.
+
 ### 0.3.0 — Cache-only Dirigent statistics (2026-07-27)
 
 - **Breaking:** `/dirigent-stats` now reports only cache-backed root and unique subagent-run token totals, grouped by role, provider, and model; unavailable cache data uses the no-data result.
@@ -69,6 +73,10 @@ Breaking changes:
 - `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 ## itixo-codex
+
+### 0.3.1 — Automatic safe agent cleanup (2026-07-27)
+
+Codex now automatically and safely removes temporary worktrees and branches created by its agents after work completes.
 
 ### 0.3.0 — Cache-only Dirigent statistics (2026-07-27)
 
