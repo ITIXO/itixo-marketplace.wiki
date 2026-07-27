@@ -6,6 +6,8 @@ This guide covers installation and usage for all supported platforms. Jump to yo
 - [Claude Desktop](#claude-desktop)
 - [Codex app (GUI)](#codex-app-gui)
 - [Codex CLI](#codex-cli)
+- [GitHub Copilot app (GUI)](#github-copilot-app-gui)
+- [Copilot CLI](#copilot-cli)
 
 ---
 
@@ -215,6 +217,106 @@ codex plugin marketplace remove itixo-marketplace
 ```
 
 The interactive CLI plugin browser can also install or uninstall plugins and toggle an installed plugin on or off.
+
+---
+
+## GitHub Copilot app (GUI)
+
+GitHub Copilot app manages plugins from its visual **Settings → Plugins** screen. Terminal commands belong only in the [Copilot CLI section](#copilot-cli).
+
+### Add the Marketplace
+
+1. Open the GitHub Copilot app and go to **Settings → Plugins**.
+2. Select **Add marketplace**.
+3. Enter `ITIXO-Playground/itixo-marketplace`, then confirm the marketplace.
+
+The marketplace appears in the Plugins settings and its plugins become available to install.
+
+### Install the itixo-copilot Plugin
+
+1. In **Settings → Plugins**, open **Itixo Marketplace**.
+2. Find **itixo-copilot** and select **Install**.
+3. Start a new Copilot session so the plugin's agents, skills, hooks, and rules are loaded.
+
+Use the `dirigent` skill for multi-step orchestration. The Copilot plugin includes native `itixo-*` agents; no separate agent-template installer is required.
+
+### Verify Installation
+
+Open **Settings → Plugins** and check the installed plugins list. **itixo-copilot** should be present and enabled. Start a new session if its agents or skills are not available yet.
+
+### Update or Remove the Plugin
+
+In **Settings → Plugins**, open **itixo-copilot** and choose **Update** when a newer version is available. Choose **Disable** to keep it installed but inactive, or **Uninstall** to remove it.
+
+---
+
+## Copilot CLI
+
+Copilot CLI is the terminal-first GitHub Copilot experience. It can register Git or local marketplaces and install, list, update, enable, disable, or uninstall their plugins.
+
+### Add the Marketplace
+
+In your terminal, run:
+
+```bash
+copilot plugin marketplace add ITIXO-Playground/itixo-marketplace
+```
+
+This registers the GitHub marketplace under its declared name, `itixo-marketplace`.
+
+### Install the itixo-copilot Plugin
+
+Install the plugin from the registered marketplace:
+
+```bash
+copilot plugin install itixo-copilot@itixo-marketplace
+```
+
+You can also start an interactive Copilot CLI session and run:
+
+```
+/plugin install itixo-copilot@itixo-marketplace
+```
+
+Use the `dirigent` skill for multi-step orchestration. The plugin's native `itixo-*` agents are available directly after installation; no separate agent-template installer is required.
+
+### Verify Installation
+
+List installed plugins:
+
+```bash
+copilot plugin list
+```
+
+Confirm that `itixo-copilot` from `itixo-marketplace` is installed and enabled. Start a new Copilot CLI session after installation so the plugin's bundled capabilities are loaded.
+
+### Update or Remove the Plugin
+
+Update the plugin to its latest marketplace version:
+
+```bash
+copilot plugin update itixo-copilot
+```
+
+Disable it without uninstalling:
+
+```bash
+copilot plugin disable itixo-copilot
+```
+
+Uninstall the plugin:
+
+```bash
+copilot plugin uninstall itixo-copilot
+```
+
+Remove the marketplace source when it is no longer needed:
+
+```bash
+copilot plugin marketplace remove itixo-marketplace
+```
+
+The interactive CLI plugin browser can also browse marketplaces, install or uninstall plugins, and toggle an installed plugin on or off.
 
 ---
 
