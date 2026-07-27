@@ -1,5 +1,9 @@
 ## itixo-claude
 
+### 0.3.0 — Cache-only Dirigent statistics (2026-07-27)
+
+- **Breaking:** `/dirigent-stats` now reports only cache-backed root and unique subagent-run token totals, grouped by role, provider, and model; unavailable cache data uses the no-data result.
+
 ### 0.2.11 — Selectable Dirigent statistics views (2026-07-23)
 
 Claude Dirigent statistics can now show agent usage, model usage, or both through `--view agents|models|both`, with both tables remaining the default. Reports use exact `kToks` values, and totals cover the root session plus recursive agents and each agent's input, cache, and output work without double-counting alternate table groupings.
@@ -59,6 +63,10 @@ Breaking changes:
 - `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 ## itixo-codex
+
+### 0.3.0 — Cache-only Dirigent statistics (2026-07-27)
+
+- **Breaking:** `/dirigent-stats` now reports only cache-backed root and unique subagent-run token totals, grouped by role, provider, and model; unavailable cache data uses the no-data result.
 
 ### 0.2.13 — Selectable Dirigent statistics views (2026-07-23)
 
