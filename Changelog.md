@@ -1,10 +1,8 @@
-## itixo-copilot
-
-### 0.1.1 — Exact Copilot Dirigent statistics (2026-07-24)
-
-Copilot now documents `/itixo-copilot/dirigent-stats`, which reports exact recorded token usage for the current session and correlated recursive subagents. OpenTelemetry JSONL export must be enabled before starting a session; missing, malformed, unrelated, or ambiguous telemetry is reported as unavailable, with no estimates or transcript/database fallback.
-
 ## itixo-claude
+
+### 0.5.0 — Public display name itixo (2026-07-28)
+
+The Claude plugin's public display name is now `itixo`; its technical plugin ID remains `itixo-claude`.
 
 ### 0.4.0 — Remove Dirigent statistics (2026-07-27)
 
@@ -77,6 +75,10 @@ Breaking changes:
 - `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 ## itixo-codex
+
+### 0.5.0 — Public display name itixo (2026-07-28)
+
+The Codex plugin's public display name is now `itixo`; its technical plugin ID remains `itixo-codex`.
 
 ### 0.4.0 — Remove Dirigent statistics (2026-07-27)
 
@@ -157,6 +159,10 @@ Breaking changes:
 - `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 ## itixo-copilot
+
+### 0.3.0 — Public display name itixo (2026-07-28)
+
+The Copilot plugin's public display name is now `itixo`; its technical plugin ID remains `itixo-copilot`.
 
 ### 0.2.0 — Full Dirigent orchestration parity (2026-07-27)
 
