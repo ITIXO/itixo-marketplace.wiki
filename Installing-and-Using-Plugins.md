@@ -1,4 +1,4 @@
-# Installing and Using Plugins from Itixo Marketplace
+# Installing and Using Plugins from itixo
 
 This guide covers installation and usage for all supported platforms. Jump to your environment below:
 
@@ -28,7 +28,7 @@ Claude Code will fetch the marketplace manifest and register it locally.
 Once the marketplace is registered, install the plugin:
 
 ```
-/plugin install itixo-claude@itixo-marketplace
+/plugin install itixo-claude@itixo
 ```
 
 Claude Code will download and configure the plugin, adding its agents, skills, and orchestration rules to your environment.
@@ -50,7 +50,7 @@ To check that `itixo-claude` is active, type `/` in your chat to see a list of a
 **To update:** Run the install command again. Claude Code will pull the latest version from the marketplace.
 
 ```
-/plugin install itixo-claude@itixo-marketplace
+/plugin install itixo-claude@itixo
 ```
 
 **To remove:** Use your Claude plugin or marketplace settings UI to uninstall `itixo-claude`. For the exact uninstall command syntax, check `/help` or consult Claude's documentation. *(The exact uninstall command is not confirmed in this repo.)*
@@ -72,7 +72,7 @@ The marketplace appears as a chip at the top of the Plugins page, and its plugin
 ### Install the itixo-claude Plugin
 
 1. On the same **Plugins** page, click **Browse**.
-2. Find **Itixo claude** (from the `itixo-marketplace` marketplace) and install it.
+2. Find **itixo** (from the `itixo` marketplace) and install it.
 
 ### Verify Installation
 
@@ -80,7 +80,7 @@ The installed plugin appears in the plugin list on the **Plugins** page (author:
 
 ### Enable Auto-Updates (Recommended)
 
-Third-party marketplaces have auto-update **disabled by default** (only official Anthropic marketplaces auto-update out of the box). After adding the marketplace, check the auto-update setting so `itixo-claude` picks up new versions automatically: open the `ITIXO-Playground/itixo-marketplace` marketplace chip at the top of the **Plugins** page and enable auto-update / automatic sync if the toggle is available there.
+Third-party marketplaces have auto-update **disabled by default** (only official Anthropic marketplaces auto-update out of the box). After adding the marketplace, check the auto-update setting so `itixo-claude` picks up new versions automatically: open the **itixo** marketplace chip at the top of the **Plugins** page and enable auto-update / automatic sync if the toggle is available there.
 
 ### Update or Remove the Plugin
 
@@ -103,16 +103,16 @@ Codex is the code-focused experience in the ChatGPT desktop app. Plugin setup is
 5. In **Source**, enter `ITIXO-Playground/itixo-marketplace`.
 6. Leave **Git ref** and **Sparse paths** empty to use the repository defaults, then select **Add marketplace**.
 
-The new source appears as **Itixo Marketplace** in the Plugins directory.
+The new source appears as **itixo** in the Plugins directory.
 
 ### Install the itixo-codex Plugin
 
-1. In **Plugins**, select **Itixo Marketplace** as the source, or search for **itixo-codex**.
+1. In **Plugins**, select **itixo** as the source, or search for **itixo-codex**.
 2. Open the **itixo-codex** plugin details.
 3. Select the plus button or **Install plugin**.
 4. Start a new Codex chat so the plugin's skills, prompts, tools, and rules are loaded.
 
-### Install the Itixo Custom Agents
+### Install the itixo Custom Agents
 
 `itixo-codex` includes templates for the shared `itixo-*` custom agents, but Codex does not discover templates while they remain inside a plugin. After installing the plugin, invoke the `itixo-codex:install-agents` skill in a new Codex task.
 
@@ -148,19 +148,19 @@ In your terminal, run:
 codex plugin marketplace add ITIXO-Playground/itixo-marketplace
 ```
 
-This adds the Git marketplace under its declared name, `itixo-marketplace`.
+This adds the Git marketplace under its declared name, `itixo`.
 
 ### Install the itixo-codex Plugin
 
 Install the plugin from the registered marketplace:
 
 ```bash
-codex plugin add itixo-codex@itixo-marketplace
+codex plugin add itixo-codex@itixo
 ```
 
-Start a new Codex CLI session after installation so the plugin's bundled capabilities are loaded. You can also launch the interactive CLI, open its plugin browser, select the **itixo-marketplace** tab, and install **itixo-codex** there.
+Start a new Codex CLI session after installation so the plugin's bundled capabilities are loaded. You can also launch the interactive CLI, open its plugin browser, select the **itixo** tab, and install **itixo-codex** there.
 
-### Install the Itixo Custom Agents
+### Install the itixo Custom Agents
 
 In the new CLI session, invoke `itixo-codex:install-agents` before using `dirigent`. Choose **personal** scope for `~/.codex/agents/`, or **project** scope for `<project-root>/.codex/agents/` and provide the project root explicitly. The same tier defaults and optional repeatable per-agent model and effort overrides described above apply to CLI installation.
 
@@ -188,32 +188,32 @@ The installer updates only exact Itixo-managed TOML files, refuses unmanaged con
 
 ### Verify Installation
 
-List plugins from the Itixo marketplace:
+List plugins from the itixo marketplace:
 
 ```bash
-codex plugin list --marketplace itixo-marketplace
+codex plugin list --marketplace itixo
 ```
 
-Confirm that `itixo-codex@itixo-marketplace` reports `installed, enabled` and the expected version.
+Confirm that `itixo-codex@itixo` reports `installed, enabled` and the expected version.
 
 ### Update or Remove the Plugin
 
 Refresh the Git marketplace to pick up its latest plugin versions:
 
 ```bash
-codex plugin marketplace upgrade itixo-marketplace
+codex plugin marketplace upgrade itixo
 ```
 
 Remove the plugin without removing the marketplace:
 
 ```bash
-codex plugin remove itixo-codex@itixo-marketplace
+codex plugin remove itixo-codex@itixo
 ```
 
 Remove the marketplace source when it is no longer needed:
 
 ```bash
-codex plugin marketplace remove itixo-marketplace
+codex plugin marketplace remove itixo
 ```
 
 The interactive CLI plugin browser can also install or uninstall plugins and toggle an installed plugin on or off.
@@ -234,7 +234,7 @@ The marketplace appears in the Plugins settings and its plugins become available
 
 ### Install the itixo-copilot Plugin
 
-1. In **Settings → Plugins**, open **Itixo Marketplace**.
+1. In **Settings → Plugins**, open **itixo**.
 2. Find **itixo-copilot** and select **Install**.
 3. Start a new Copilot session so the plugin's agents, skills, hooks, and rules are loaded.
 
@@ -262,20 +262,20 @@ In your terminal, run:
 copilot plugin marketplace add ITIXO-Playground/itixo-marketplace
 ```
 
-This registers the GitHub marketplace under its declared name, `itixo-marketplace`.
+This registers the GitHub marketplace under its declared name, `itixo`.
 
 ### Install the itixo-copilot Plugin
 
 Install the plugin from the registered marketplace:
 
 ```bash
-copilot plugin install itixo-copilot@itixo-marketplace
+copilot plugin install itixo-copilot@itixo
 ```
 
 You can also start an interactive Copilot CLI session and run:
 
 ```
-/plugin install itixo-copilot@itixo-marketplace
+/plugin install itixo-copilot@itixo
 ```
 
 Use the `dirigent` skill for multi-step orchestration. The plugin's native `itixo-*` agents are available directly after installation; no separate agent-template installer is required.
@@ -288,7 +288,7 @@ List installed plugins:
 copilot plugin list
 ```
 
-Confirm that `itixo-copilot` from `itixo-marketplace` is installed and enabled. Start a new Copilot CLI session after installation so the plugin's bundled capabilities are loaded.
+Confirm that `itixo-copilot` from `itixo` is installed and enabled. Start a new Copilot CLI session after installation so the plugin's bundled capabilities are loaded.
 
 ### Update or Remove the Plugin
 
@@ -313,7 +313,7 @@ copilot plugin uninstall itixo-copilot
 Remove the marketplace source when it is no longer needed:
 
 ```bash
-copilot plugin marketplace remove itixo-marketplace
+copilot plugin marketplace remove itixo
 ```
 
 The interactive CLI plugin browser can also browse marketplaces, install or uninstall plugins, and toggle an installed plugin on or off.
