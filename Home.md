@@ -1,6 +1,10 @@
-# itixo
+A marketplace of plugins that bring shared orchestration, role prompts, rules, and skills to your AI coding assistant — currently supporting Claude, Codex, and Copilot.
 
-Welcome to **itixo**, a collection of plugins for Claude, Codex, and Copilot CLI. The plugins bring itixo's shared orchestration, role prompts, rules, and skills into Claude Code, Claude Desktop, the Codex experience in the ChatGPT desktop app, Codex CLI, and the GitHub Copilot app and CLI.
+## Get Started
+
+- Install the marketplace [Claude](Claude) [Codex](Codex) [Copilot](Copilot)
+- Install a plugin [Claude](Claude) [Codex](Codex) [Copilot](Copilot)
+- Use it [Claude](Claude) [Codex](Codex) [Copilot](Copilot)
 
 ## Available Plugins
 
@@ -9,14 +13,3 @@ Welcome to **itixo**, a collection of plugins for Claude, Codex, and Copilot CLI
 - **itixo-codex** — The shared itixo library for Codex, with reusable role prompts, rules, skills, and orchestration conventions. It includes custom-agent TOML templates and an explicit installer for the `itixo-*` agent roles.
 
 - **itixo-copilot** — The shared itixo library for GitHub Copilot, with native `itixo-*` agents, skills, hooks, and orchestration rules for the Copilot app and Copilot CLI.
-
-## Getting Started
-
-Head over to **[Installing and Using Plugins](Installing-and-Using-Plugins)** for step-by-step instructions to:
-
-- Add the marketplace to Claude Code, Claude Desktop, the Codex app, Codex CLI, the GitHub Copilot app, or Copilot CLI
-- Install and activate plugins
-- Install the required Codex custom agents after installing `itixo-codex`
-- Verify installation and manage updates
-
-Choose the section that matches your environment, and follow along at your own pace.
