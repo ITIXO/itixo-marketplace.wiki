@@ -8,8 +8,4 @@ A marketplace of plugins that bring shared orchestration, role prompts, rules, a
 
 ## Available Plugins
 
-- **itixo-claude** — A comprehensive library for Claude Code and Claude Desktop, including agents, skills, orchestration rules, and subagent configurations (built with Sonnet and Haiku models).
-
-- **itixo-codex** — The shared itixo library for Codex, with reusable role prompts, rules, skills, and orchestration conventions. It includes custom-agent TOML templates and an explicit installer for the `itixo-*` agent roles.
-
-- **itixo-copilot** — The shared itixo library for GitHub Copilot, with native `itixo-*` agents, skills, hooks, and orchestration rules for the Copilot app and Copilot CLI.
+- **itixo** — Dirigent orchestration with the eight canonical `itixo-*` agent roles, delegation rules, role prompts, and skills. Available for Claude, Codex, and Copilot; setup differs by provider, so follow the Get Started links above for your environment.
