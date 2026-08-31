@@ -1,5 +1,11 @@
 # claude
 
+## 2026-08-28
+
+### turborepo 0.1.0
+
+- New `turborepo` plugin: skills for pnpm + Turborepo microfrontend monorepos — bootstrap a new monorepo, add another Next.js application behind the path-prefix gateway, and add shared workspace packages.
+
 ## 2026-08-03
 
 ### itixo 0.8.2
@@ -108,6 +114,12 @@
 - **Breaking:** `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 # codex
+
+## 2026-08-28
+
+### turborepo 0.1.0
+
+- New `turborepo` plugin: skills for pnpm + Turborepo microfrontend monorepos — bootstrap a new monorepo, add another Next.js application behind the path-prefix gateway, and add shared workspace packages.
 
 ## 2026-08-24
 
@@ -229,6 +241,12 @@
 - **Breaking:** `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 # copilot
+
+## 2026-08-28
+
+### turborepo 0.1.0
+
+- New `turborepo` plugin: skills for pnpm + Turborepo microfrontend monorepos — bootstrap a new monorepo, add another Next.js application behind the path-prefix gateway, and add shared workspace packages.
 
 ## 2026-07-30
 
