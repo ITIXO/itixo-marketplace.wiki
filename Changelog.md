@@ -1,5 +1,19 @@
 # claude
 
+## 2026-09-24
+
+### itixo 0.8.5
+
+- Shared model aliases now record Claude-specific availability and concrete versions, so model updates can add or change supported provider choices without implying cross-provider support.
+
+### itixo 0.8.4
+
+- The `update-models` skill now documents independently changing Codex tier aliases and alias versions, and the Codex installer flow reads current catalog choices.
+
+### itixo 0.8.3
+
+- Added the user-invoked `update-models` skill for verifying official provider model IDs and reasoning efforts, updating the shared catalog from a source checkout, regenerating agent outputs, and running repository validation.
+
 ## 2026-09-14
 
 ### itixo-component-library 0.1.4
@@ -150,6 +164,26 @@
 - **Breaking:** `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 # codex
+
+## 2026-09-24
+
+### itixo 0.8.1
+
+- Shared model aliases now use provider-specific availability and concrete version choices, so Codex installation can select only aliases supported by Codex while retaining compatibility selectors.
+
+### itixo 0.8.0
+
+- **Breaking:** Codex installation now selects a tier alias and then a concrete model version from the shared catalog. Existing managed installs must be rerun with the desired tier and version choices.
+
+### itixo 0.7.5
+
+- Added the user-invoked `update-models` skill for verifying official provider model IDs and reasoning efforts, updating the shared catalog from a source checkout, regenerating Codex templates, and running repository validation.
+
+## 2026-09-23
+
+### itixo 0.7.4
+
+- Codex agents now default to GPT-6 Sol, GPT-6 Luna, and GPT-6 Astra by role, while installer overrides retain GPT-5.6 choices and add GPT-6 model aliases.
 
 ## 2026-09-14
 
@@ -313,6 +347,26 @@
 - **Breaking:** `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 # copilot
+
+## 2026-09-24
+
+### itixo 0.7.5
+
+- Shared model aliases now record Copilot-specific availability and concrete versions, so model updates can add or change supported provider choices without implying cross-provider support.
+
+### itixo 0.7.4
+
+- The `update-models` skill now documents independently changing Codex tier aliases and alias versions, and the Codex installer flow reads current catalog choices.
+
+### itixo 0.7.3
+
+- Added the user-invoked `update-models` skill for verifying official provider model IDs and reasoning efforts, updating the shared catalog from a source checkout, regenerating agent outputs, and running repository validation.
+
+## 2026-09-23
+
+### itixo 0.7.2
+
+- The security-review agent now defaults to Claude Opus 5.5.
 
 ## 2026-09-14
 
