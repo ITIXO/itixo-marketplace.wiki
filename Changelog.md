@@ -1,5 +1,12 @@
 # claude
 
+## 2026-09-29
+
+### itixo 0.9.0
+
+- **Breaking:** Removed the Claude `update-models` skill. Claude continues using generated native agents; the source model updater remains available in Codex and Copilot.
+- Claude model options now include the catalogued `claude-sonnet-5-5` choice; the default remains unchanged.
+
 ## 2026-09-24
 
 ### itixo 0.8.5
@@ -164,6 +171,12 @@
 - **Breaking:** `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 # codex
+
+## 2026-09-29
+
+### itixo 0.8.2
+
+- The model updater now presents current model and agent-level tables, then applies confirmed Codex model changes through `itixo:install-agents` after validation.
 
 ## 2026-09-24
 
@@ -347,6 +360,12 @@
 - **Breaking:** `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 # copilot
+
+## 2026-09-29
+
+### itixo 0.7.6
+
+- The model updater now presents current model and agent-level tables and collects provider choices through a questionnaire when available. gh-aw alias patterns are discovery hints; Copilot model IDs are verified separately.
 
 ## 2026-09-24
 
