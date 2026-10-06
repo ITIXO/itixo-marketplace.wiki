@@ -1,5 +1,11 @@
 # claude
 
+## 2026-10-05
+
+### itixo 0.10.0
+
+- **Breaking:** Dirigent now tracks default and session enablement in hook-backed provider state. Explicit slash or plain-language toggles affect the current session; global toggles also save/remove the provider-profile default for new sessions. Hooks inject instructions, not permission controls; unavailable hooks or storage cannot report success. Claude's investigation nudge, tool log, and delegation summary follow the enabled state.
+
 ## 2026-09-29
 
 ### itixo 0.9.0
@@ -171,6 +177,12 @@
 - **Breaking:** `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 # codex
+
+## 2026-10-05
+
+### itixo 0.9.0
+
+- **Breaking:** Dirigent now tracks default and session enablement in hook-backed provider state. Explicit slash or plain-language toggles affect the current session; global toggles also save/remove the provider-profile default for new sessions. Hooks inject instructions, not permission controls; unavailable hooks or storage cannot report success. Codex's existing runtime-model hook remains independent.
 
 ## 2026-09-29
 
@@ -360,6 +372,12 @@
 - **Breaking:** `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 # copilot
+
+## 2026-10-05
+
+### itixo 0.8.0
+
+- **Breaking:** Dirigent now tracks default and session enablement in hook-backed provider state. Explicit slash or plain-language toggles affect the current session; global toggles also save/remove the provider-profile default for new sessions. Hooks inject instructions, not permission controls; unavailable hooks or storage cannot report success. Copilot prompt-hook output cannot inject context, and its built-in general-purpose agent has no subagent-start hook.
 
 ## 2026-09-29
 
