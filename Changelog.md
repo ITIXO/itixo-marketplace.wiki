@@ -1,5 +1,15 @@
 # claude
 
+## 2026-10-08
+
+### itixo 0.10.4
+
+- Set Claude mid-tier Sonnet and cheap-tier Haiku agents to medium effort.
+
+### itixo 0.10.3
+
+- Add explicit Haiku 5.5 and Haiku 4.5 choices while keeping the provider-aware `haiku` default (Haiku 5.5 on Anthropic).
+
 ## 2026-10-05
 
 ### itixo 0.10.2
@@ -186,6 +196,20 @@
 - **Breaking:** `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 # codex
+
+## 2026-10-08
+
+### itixo 0.9.6
+
+- Run the model updater from any project using the packaged catalog and bundled installer, preserving confirmed installed agent model and effort overrides.
+
+### itixo 0.9.5
+
+- The model updater now recognizes source checkouts through the root `AGENTS.md` instructions.
+
+### itixo 0.9.4
+
+- Default Sol agents to GPT-6.1 Sol with medium effort; retain GPT-6 Sol, GPT-5.6 Sol, and pinned compatibility selectors.
 
 ## 2026-10-05
 
@@ -393,6 +417,24 @@
 - **Breaking:** `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 # copilot
+
+## 2026-10-08
+
+### itixo 0.8.7
+
+- Run the model updater without a marketplace clone: inspect installed agent defaults, update only the Itixo plugin through Copilot, and verify the new packaged definitions.
+
+### itixo 0.8.6
+
+- The model updater now recognizes source checkouts through the root `AGENTS.md` instructions.
+
+### itixo 0.8.5
+
+- Default cheap-tier agents to `claude-haiku-5.5`, retaining `claude-haiku-4.5` for explicit pinning.
+
+### itixo 0.8.4
+
+- Default the optional `sol` alias to GPT-6.1 Sol while retaining older versions; existing tier assignments and Haiku 4.5 remain available.
 
 ## 2026-10-05
 
