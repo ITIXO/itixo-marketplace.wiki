@@ -2,6 +2,11 @@
 
 ## 2026-10-08
 
+### itixo 0.10.5
+
+- Add the `itixo-junior-builder` agent: a cheap-tier junior developer for well-scoped, unambiguously specified changes and file/repo scaffolding; Dirigent now routes such tasks to it instead of `itixo-builder`.
+- Dirigent now loads model and override details on demand from `rules/models.md`, keeping its always-on rules shorter.
+
 ### itixo 0.10.4
 
 - Set Claude mid-tier Sonnet and cheap-tier Haiku agents to medium effort.
@@ -198,6 +203,12 @@
 # codex
 
 ## 2026-10-08
+
+### itixo 0.9.7
+
+- Add the `itixo-junior-builder` agent: a cheap-tier junior developer for well-scoped, unambiguously specified changes and file/repo scaffolding; Dirigent now routes such tasks to it instead of `itixo-builder`.
+- Rerun `itixo:install-agents` to install the new agent template.
+- Dirigent now loads model and override details on demand from `rules/models.md`, keeping its always-on rules shorter.
 
 ### itixo 0.9.6
 
@@ -419,6 +430,11 @@
 # copilot
 
 ## 2026-10-08
+
+### itixo 0.8.8
+
+- Add the `itixo-junior-builder` agent: a cheap-tier junior developer for well-scoped, unambiguously specified changes and file/repo scaffolding; Dirigent now routes such tasks to it instead of `itixo-builder`.
+- Dirigent now loads model and override details on demand from `rules/models.md`, keeping its always-on rules shorter.
 
 ### itixo 0.8.7
 
