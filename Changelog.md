@@ -1,5 +1,11 @@
 # claude
 
+## 2026-10-27
+
+### itixo 0.10.6
+
+- Show descriptive status messages while Claude hooks run.
+
 ## 2026-10-08
 
 ### itixo 0.10.5
@@ -203,6 +209,10 @@
 # codex
 
 ## 2026-10-27
+
+### itixo 0.9.9
+
+- Show descriptive names for Codex hooks in the plugin settings.
 
 ### itixo 0.9.8
 
