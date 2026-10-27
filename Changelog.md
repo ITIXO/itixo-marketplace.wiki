@@ -202,6 +202,12 @@
 
 # codex
 
+## 2026-10-27
+
+### itixo 0.9.8
+
+- Default mid-tier agents and the `terra` alias to GPT-6.1 Terra with medium effort; retain GPT-5.6 Terra through its full model ID or an explicit version choice.
+
 ## 2026-10-08
 
 ### itixo 0.9.7
@@ -428,6 +434,12 @@
 - **Breaking:** `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 # copilot
+
+## 2026-10-27
+
+### itixo 0.8.9
+
+- Default the optional `terra` alias to GPT-6.1 Terra while retaining GPT-5.6 Terra for explicit selection and existing agent defaults.
 
 ## 2026-10-08
 
