@@ -208,6 +208,12 @@
 
 # codex
 
+## 2026-11-18
+
+### itixo 0.9.10
+
+- Default the `astra` and `sol` aliases to GPT-6.2 Astra and GPT-6.2 Sol, retaining older versions for explicit selection. Rerun `itixo:install-agents` to apply the security-tier default.
+
 ## 2026-10-27
 
 ### itixo 0.9.9
@@ -444,6 +450,12 @@
 - **Breaking:** `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 # copilot
+
+## 2026-11-18
+
+### itixo 0.8.10
+
+- Default the `astra` and `sol` aliases to GPT-6.2 Astra and GPT-6.2 Sol, retaining older versions for explicit selection.
 
 ## 2026-10-27
 
