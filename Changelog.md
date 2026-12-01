@@ -1,5 +1,12 @@
 # claude
 
+## 2026-12-01
+
+### itixo 0.10.7
+
+- Dirigent turns on or off only when you explicitly ask, for example `/dirigent`, "use dirigent", "dirigent on", "dirigent off", or "use dirigent globally"; it is never enabled from the content or complexity of a request.
+- Accept bare "dirigent on" and "dirigent off" toggles, optionally followed by "globally" or "for future sessions".
+
 ## 2026-10-27
 
 ### itixo 0.10.6
@@ -207,6 +214,13 @@
 - **Breaking:** `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 # codex
+
+## 2026-12-01
+
+### itixo 0.9.11
+
+- Dirigent turns on or off only when you explicitly ask, for example `/dirigent`, "use dirigent", "dirigent on", "dirigent off", or "use dirigent globally"; it is never enabled from the content or complexity of a request.
+- Accept bare "dirigent on" and "dirigent off" toggles, optionally followed by "globally" or "for future sessions".
 
 ## 2026-11-18
 
@@ -450,6 +464,13 @@
 - **Breaking:** `itixo-codex` is a native `.codex-plugin` and is no longer listed in the Claude marketplace.
 
 # copilot
+
+## 2026-12-01
+
+### itixo 0.8.11
+
+- Dirigent turns on or off only when you explicitly ask, for example `/dirigent`, "use dirigent", "dirigent on", "dirigent off", or "use dirigent globally"; it is never enabled from the content or complexity of a request.
+- Accept bare "dirigent on" and "dirigent off" toggles, optionally followed by "globally" or "for future sessions".
 
 ## 2026-11-18
 
